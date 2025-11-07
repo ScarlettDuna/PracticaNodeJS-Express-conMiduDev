@@ -1,0 +1,15 @@
+# Para recuperar información del pokemon ditto 
+# GET http://localhost:1234/pokemon/ditto
+
+# Para crear un Pokemon
+# importante! dejar una línea entre la declaración del POST y json 
+POST http://localhost:1234/pokemon
+Content-Type: application/json 
+
+{
+    "name": "ditto",
+    "type": "normal",
+    "moves": [
+        "transform"
+    ]
+}
